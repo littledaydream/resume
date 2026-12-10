@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>張育誌 Yu-Chih Chang｜醫療器材應用工程師</title>
+<meta name="description" content="職能治療師，臨床年資逾 8 年；開發輔具評估 AI 自填、聯合評估報告與多語照護溝通等臨床工具，2026 ICARE 輔具通用設計競賽銅獎。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1d2a2e;
+    --muted: #5b6b70;
+    --line: #dfe7e8;
+    --accent: #0f6b6e;
+    --accent-soft: #e6f2f2;
+    --warm: #c46a2b;
+    --paper: #ffffff;
+    --bg: #f3f6f6;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Noto Sans TC", "PingFang TC", "Heiti TC", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(15,107,110,.35); }
+  a:hover { border-bottom-color: var(--accent); }
+
+  .toolbar {
+    max-width: 920px; margin: 24px auto 0; padding: 0 24px;
+    display: flex; justify-content: flex-end; gap: 10px;
+  }
+  .toolbar a {
+    border: 1px solid var(--accent); border-radius: 999px; padding: 6px 16px;
+    font-size: 14px; font-weight: 500; background: var(--paper);
+  }
+  .toolbar a.primary { background: var(--accent); color: #fff; }
+
+  .page {
+    max-width: 920px; margin: 16px auto 48px; background: var(--paper);
+    border-radius: 14px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 8px 28px rgba(16,48,52,.08);
+    overflow: hidden;
+  }
+
+  /* Header */
+  header.hero {
+    padding: 44px 56px 34px;
+    background: linear-gradient(135deg, #0f6b6e 0%, #134e5e 100%);
+    color: #fff; position: relative;
+  }
+  header.hero::after {
+    content: ""; position: absolute; right: -60px; top: -60px; width: 240px; height: 240px;
+    border-radius: 50%; border: 36px solid rgba(255,255,255,.06);
+  }
+  .name { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  .name h1 {
+    margin: 0; font-family: "Noto Serif TC", serif; font-weight: 900;
+    font-size: 40px; letter-spacing: .08em; line-height: 1.2;
+  }
+  .name .en { font-size: 17px; letter-spacing: .06em; opacity: .85; }
+  .role { margin: 8px 0 18px; font-size: 18px; font-weight: 500; letter-spacing: .04em; }
+  .role span { display: inline-block; background: rgba(255,255,255,.14); border-radius: 6px; padding: 2px 10px; }
+  .contact { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 14px; }
+  .contact a, .contact span { color: #fff; border-bottom: none; opacity: .95; }
+  .contact a:hover { text-decoration: underline; }
+  .contact b { font-weight: 500; opacity: .7; margin-right: 6px; }
+
+  /* Highlights */
+  .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border-bottom: 1px solid var(--line);
+  }
+  .stat { padding: 18px 20px 16px; text-align: center; border-right: 1px solid var(--line); }
+  .stat:last-child { border-right: none; }
+  .stat strong { display: block; font-size: 26px; font-weight: 900; color: var(--accent); line-height: 1.2; }
+  .stat small { font-size: 13px; color: var(--muted); }
+
+  main { padding: 10px 56px 40px; }
+  section { display: grid; grid-template-columns: 132px 1fr; gap: 0 28px; padding: 26px 0 8px; border-bottom: 1px solid var(--line); }
+  section:last-child { border-bottom: none; }
+  section > h2 {
+    margin: 2px 0 0; font-size: 16px; font-weight: 700; color: var(--accent);
+    letter-spacing: .1em; position: relative; padding-top: 10px;
+  }
+  section > h2::before { content: ""; position: absolute; top: 0; left: 0; width: 28px; height: 3px; background: var(--warm); border-radius: 2px; }
+  .body > p { margin: 0 0 12px; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; margin-bottom: 14px; }
+  .skill h3 { margin: 0 0 4px; font-size: 14px; font-weight: 700; }
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tags span { background: var(--accent-soft); color: #134e50; border-radius: 4px; padding: 1px 8px; font-size: 13px; }
+
+  /* Jobs */
+  .job { margin-bottom: 16px; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .job-head h3 { margin: 0; font-size: 16px; font-weight: 700; }
+  .job-head h3 em { font-style: normal; font-weight: 500; color: var(--muted); }
+  .job-head time { font-size: 13px; color: var(--muted); white-space: nowrap; }
+  ul { margin: 4px 0 0; padding-left: 1.15em; }
+  li { margin: 2px 0; }
+  li::marker { color: var(--accent); }
+
+  /* Projects */
+  .group { margin: 0 0 8px; font-size: 13px; font-weight: 700; color: var(--warm); letter-spacing: .12em; }
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
+  .card { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px 12px; break-inside: avoid; }
+  .card.wide { grid-column: 1 / -1; }
+  .card h3 { margin: 0; font-size: 15px; font-weight: 700; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .card h3 a { border-bottom: none; }
+  .card h3 a::after { content: "↗"; font-size: 12px; margin-left: 3px; }
+  .card .kind { font-size: 12.5px; font-weight: 500; color: var(--muted); }
+  .card p { margin: 4px 0 0; font-size: 14px; line-height: 1.65; }
+  .card .badge {
+    display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 500; color: #8a4512;
+    background: #fbeee3; border-radius: 4px; padding: 0 7px;
+  }
+
+  /* Education & certs */
+  .edu { font-weight: 700; margin: 0 0 8px; }
+  .certs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; margin: 0 0 14px; padding: 0; list-style: none; }
+  .certs li { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px dotted var(--line); padding-bottom: 4px; }
+  .certs li span:last-child { color: var(--muted); font-size: 13.5px; text-align: right; }
+
+  footer { text-align: center; color: var(--muted); font-size: 12px; padding: 0 0 32px; }
+
+  @media (max-width: 720px) {
+    body { font-size: 14.5px; }
+    header.hero { padding: 32px 22px 26px; }
+    .name h1 { font-size: 32px; }
+    main { padding: 4px 22px 28px; }
+    section { grid-template-columns: 1fr; padding-top: 22px; }
+    section > h2 { margin-bottom: 12px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .stat:nth-child(2) { border-right: none; }
+    .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    .skills, .projects, .certs { grid-template-columns: 1fr; }
+    .toolbar { padding: 0 16px; }
+    .page { border-radius: 0; margin-top: 12px; }
+  }
+
+  @page { size: A4; margin: 11mm 0 10mm; }
+  @page :first { margin: 0 0 10mm; }
+  @media print {
+    body { background: #fff; font-size: 10.2pt; line-height: 1.6; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .toolbar, footer { display: none; }
+    .page { max-width: none; margin: 0; border-radius: 0; box-shadow: none; overflow: visible; }
+    header.hero { padding: 11mm 15mm 7mm; }
+    header.hero::after { width: 170px; height: 170px; border-width: 26px; }
+    .name h1 { font-size: 27pt; }
+    .name .en { font-size: 11pt; }
+    .role { font-size: 12pt; margin: 4px 0 10px; }
+    .contact { font-size: 9.4pt; }
+    .stat { padding: 8px 8px 7px; }
+    .stat strong { font-size: 16pt; }
+    .stat small { font-size: 8.4pt; }
+    main { padding: 0 15mm; }
+    section { grid-template-columns: 30mm 1fr; gap: 0 5mm; padding: 12px 0 4px; }
+    section > h2 { font-size: 10.8pt; padding-top: 7px; letter-spacing: .06em; }
+    section > h2::before { width: 22px; height: 2.5px; }
+    .body > p { margin-bottom: 7px; }
+    .skills { gap: 5px 16px; margin-bottom: 7px; }
+    .skill h3 { font-size: 9.8pt; margin-bottom: 2px; }
+    .tags { gap: 3px; }
+    .tags span { font-size: 8.8pt; padding: 0 6px; }
+    .job { margin-bottom: 9px; break-inside: avoid; }
+    .job-head h3 { font-size: 10.8pt; }
+    .job-head time { font-size: 8.6pt; }
+    ul { margin-top: 2px; }
+    li { margin: 1px 0; }
+    .group { font-size: 9.2pt; margin-bottom: 6px; }
+    .projects { gap: 8px; margin-bottom: 11px; }
+    .card { padding: 8px 10px; border-radius: 6px; }
+    .card h3 { font-size: 10.5pt; }
+    .card .kind { font-size: 8.8pt; }
+    .card p { font-size: 9.4pt; line-height: 1.55; margin-top: 2px; }
+    .card .badge { font-size: 8.6pt; margin-top: 4px; }
+    .card h3 a::after { content: ""; }
+    .edu { margin-bottom: 4px; }
+    .certs { gap: 3px 18px; margin-bottom: 8px; }
+    .certs li { padding-bottom: 2px; }
+    .certs li span:last-child { font-size: 9.2pt; }
+    section.break-before { break-before: page; padding-top: 0; }
+    section:last-child { border-bottom: none; }
+    a { border-bottom: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="toolbar">
+  <a href="張育誌_醫療器材應用工程師履歷.pdf" class="primary" download>下載 PDF</a>
+  <a href="mailto:thenaiver@gmail.com">Email 聯絡</a>
+</nav>
+
+<div class="page">
+  <header class="hero">
+    <div class="name">
+      <h1>張育誌</h1>
+      <span class="en">Yu-Chih Chang</span>
+    </div>
+    <p class="role"><span>醫療器材應用工程師</span></p>
+    <div class="contact">
+      <span><b>手機</b>+886 975 052 582</span>
+      <a href="mailto:thenaiver@gmail.com"><b>Email</b>thenaiver@gmail.com</a>
+      <span><b>居住地</b>臺中</span>
+      <a href="https://apps.apple.com/tw/developer/yu-chih-chang/id1873729543"><b>App Store</b>開發者作品頁</a>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><strong>8 年+</strong><small>臨床職能治療</small></div>
+    <div class="stat"><strong>20 位+</strong><small>指導實習生</small></div>
+    <div class="stat"><strong>4 款</strong><small>醫療照護 iOS App 上架</small></div>
+    <div class="stat"><strong>銅獎</strong><small>2026 ICARE 輔具通用設計</small></div>
+  </div>
+
+  <main>
+    <section>
+      <h2>個人摘要</h2>
+      <div class="body">
+        <p>職能治療師，臨床年資逾 8 年，專長成人腦傷、手部外傷、兒童早療與輔具評估。熟悉治療師與照顧者在現場怎麼用器材，也做過醫材行的輔具銷售、院內採購，以及逾 20 位實習生的臨床教學，能勝任產品展示、操作教學與臨床支援。</p>
+        <p>近兩年自行開發臨床工具：輔具評估 AI 自填 App、聯合評估報告撰寫系統、多語照護溝通 App、運動治療解剖教學 App，已上架 4 款醫療照護 iOS App。2026 年以輔具作品「一扳正經」獲 ICARE 通用設計競賽銅獎，發明專利申請中。能把臨床回饋整理成研發看得懂的需求。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>核心能力</h2>
+      <div class="body">
+        <div class="skills">
+          <div class="skill"><h3>臨床與使用者需求</h3><div class="tags"><span>成人腦傷</span><span>手部外傷</span><span>兒童早療</span><span>甲類輔具評估</span><span>居家環境評估</span><span>長照與居家復能</span><span>運動治療與動作分析</span></div></div>
+          <div class="skill"><h3>醫療器材與輔具</h3><div class="tags"><span>輔具選配與銷售</span><span>耗材採購與追蹤</span><span>原型驗證計畫</span><span>專利揭露準備</span></div></div>
+          <div class="skill"><h3>品質與實證</h3><div class="tags"><span>品管圈 QCC</span><span>實證醫學文獻評讀</span><span>mini-CEX 臨床評量</span><span>成效指標設計</span></div></div>
+          <div class="skill"><h3>嵌入式與硬體</h3><div class="tags"><span>ESP32-S3</span><span>Arduino</span><span>I2C 感測器／IMU</span><span>C++</span><span>3D 列印</span></div></div>
+          <div class="skill"><h3>軟體與資料</h3><div class="tags"><span>iOS／iPadOS 上架</span><span>Web 前端</span><span>Python FastAPI</span><span>Docker</span><span>Qdrant 向量檢索</span><span>本機 LLM（Ollama）</span></div></div>
+          <div class="skill"><h3>開發流程</h3><div class="tags"><span>自動化測試</span><span>AI 輔助開發</span><span>App Store 送審</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>工作經歷</h2>
+      <div class="body">
+        <div class="job">
+          <div class="job-head"><h3>衛生福利部豐原醫院 復健科 <em>｜約用職能治療師（兼實習生臨床教師）</em></h3><time>2018.06 – 至今</time></div>
+          <ul>
+            <li>負責成人腦傷、手部外傷與兒童早期療育個案的評估與治療。</li>
+            <li>負責科內採購業務；將耗材追蹤的紙本紀錄改以 Access 建檔，讓追蹤與採購有可查的資料。</li>
+            <li>參與中風病人跌倒改善品管圈，將家屬衛教整理成一頁並搭配 QR Code，讓家屬可隨時重看。</li>
+            <li>擔任臨床教師，累計指導逾 20 位職能治療實習生。</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><h3>中臺科技大學 護理系 <em>｜客座講師</em></h3><time>2019 – 至今</time></div>
+          <ul><li>講授長照相關課程；2026 年自編「居家復能」「輔具與居家環境評估」教材。</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><h3>顧德醫療器材行 <em>｜顧問兼銷售</em></h3></div>
+          <ul><li>負責輔具銷售、產品構想與競賽提案；代表團隊參加 2026 ICARE 決審。</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><h3>治療師營業中 <em>｜創辦人、產品開發</em></h3></div>
+          <ul><li>規劃並開發兒童療育紀錄產品線（PlayLens），撰寫 B2B 訂閱營運計畫。</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><h3>聯新國際醫院 <em>｜職能治療師</em></h3></div>
+          <ul><li>從事神經復健與手部傷害個案的職能治療。</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="break-before">
+      <h2>工程與產品專案</h2>
+      <div class="body">
+        <p class="group">輔具與醫療器材</p>
+        <div class="projects">
+          <div class="card">
+            <h3>一扳正經 <span class="kind">輪椅滑坐復位輔具</span></h3>
+            <p>針對輪椅使用者滑坐、照顧者復位困難，提出輔具構想與原型驗證計畫，並整理與機械廠討論的驗證資料包。</p>
+            <span class="badge"><a href="https://www.bsmi.gov.tw/wSite/fp?ctNode=8157&amp;mp=3&amp;xItem=130558">2026 ICARE 銅獎</a>・決審報告者・發明專利申請中</span>
+          </div>
+          <div class="card">
+            <h3>ESP32-S3 六軸動作感測器 <span class="kind">嵌入式原型</span></h3>
+            <p>以 Arduino CLI 撰寫韌體，經 I2C 讀取 QMI8658 IMU；實測 1,751 筆資料穩定 50 Hz、無傳輸錯誤。另自學 3D 列印與 C++，製作動作感應器原型並在臨床試用。</p>
+          </div>
+        </div>
+
+        <p class="group">臨床報告與評估系統</p>
+        <div class="projects">
+          <div class="card">
+            <h3><a href="https://apps.apple.com/tw/app/%E6%87%B6%E7%9A%84%E5%AF%AB/id6761502859">懶的寫</a> <span class="kind">輔具評估 AI 自填 App</span></h3>
+            <p>治療師以語音、Apple Watch 錄音或紙本拍照輸入，AI 自動填寫政府步行輔具、輪椅評估報告書及 MMSE、IADL 等評估表；未提及的欄位留白，由治療師逐項核對後輸出報告。</p>
+            <span class="badge">報告撰寫時間至少減半</span>
+          </div>
+          <div class="card">
+            <h3><a href="https://webapp-phi-pink.vercel.app">PlayLens 聯合評估報告</a> <span class="kind">報告撰寫系統</span></h3>
+            <p>協助 OT、PT、ST 撰寫兒童發展聯合評估報告。解析 666 份歷史報告，建立 8,548 個去重參考段落；AI 依治療別、領域與年齡選取段落撰稿，分級只能由治療師決定，定稿後輸出 Word／PDF。</p>
+            <span class="badge">報告撰寫時間至少減半</span>
+          </div>
+        </div>
+
+        <p class="group">復健、溝通與衛教應用</p>
+        <div class="projects">
+          <div class="card">
+            <h3><a href="https://claude.ai/artifact/YDAYLSGptYFa6p3uniFj1z">動作解剖</a> <span class="kind">運動治療教學網頁與 iPad App</span></h3>
+            <p>以 3D 解剖骨架動畫說明 19 項動作，包含深蹲膝外翻、羽球與匹克球動作分析及 6 項矯正練習；以顏色標出肌肉收縮與拉長，對照正確與錯誤動作，引用 29 篇文獻。</p>
+          </div>
+          <div class="card">
+            <h3><a href="https://apps.apple.com/tw/app/%E7%84%A1%E6%87%BC%E9%9B%A2/id6838846108">無懼離</a> <span class="kind">多語照護溝通 App</span></h3>
+            <p>供臺灣家屬、醫護人員與外籍看護溝通，提供印尼文、越南文、菲律賓語的圖示、文字與語音卡；內建卡片可離線使用，可自訂卡片與錄音。</p>
+          </div>
+          <div class="card">
+            <h3><a href="https://apps.apple.com/tw/app/talkfree-%E6%BA%9D%E9%80%9A%E6%9D%BF/id6835513326">talkfree 溝通板</a> <span class="kind">輔助溝通 App</span></h3>
+            <p>給失語症與自閉症兒童使用的圖卡溝通（AAC）App；本機優先，不將個案資料傳到外部服務。</p>
+            <span class="badge">App Store 單日最高第 75 名</span>
+          </div>
+          <div class="card">
+            <h3><a href="https://roychangmacminimac-mini.taile09ce9.ts.net:10000/3goodai-2026-wait-your-turn/">語你同行</a> <span class="kind">AI 對話練習系統</span></h3>
+            <p>在本機以 Qwen3-ASR 辨識語音、Qwen 對話模型撰寫回應、Qwen3-TTS 產生角色語音。治療師可調整問題型態、句長、追問與語速；回顧頁列出逐回合辨識結果、可理解度及口吃候選。</p>
+          </div>
+          <div class="card wide">
+            <h3><a href="https://apps.apple.com/tw/app/playlens-%E6%88%90%E9%95%B7%E7%B4%80%E9%8C%84/id6787559821">PlayLens 成長紀錄</a> <span class="kind">兒童療育紀錄 App</span></h3>
+            <p>串接療育紀錄、治療師覆核與居家活動追蹤。</p>
+            <span class="badge">新竹智慧沙盒徵選備取第一名</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>學歷與證照</h2>
+      <div class="body">
+        <p class="edu">高雄醫學大學 職能治療學系 學士</p>
+        <ul class="certs">
+          <li><span>職能治療師證書</span><span>衛生福利部</span></li>
+          <li><span>甲類輔具評估人員訓練結業</span><span></span></li>
+          <li><span>長期照顧服務人員證明</span><span>臺中市政府</span></li>
+          <li><span>長照專業服務人員研習</span><span>臺中市衛生局</span></li>
+          <li><span>mini-CEX 臨床教師培訓</span><span>中國醫藥大學</span></li>
+          <li><span>Redcord 懸吊運動治療研習</span><span>Redcord</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>獲獎與學術</h2>
+      <div class="body">
+        <ul>
+          <li>2026 ICARE 輔具產品通用設計競賽銅獎：一扳正經，擔任決審報告者</li>
+          <li>新竹智慧沙盒徵選備取第一名：PlayLens</li>
+          <li>2020 臺灣職能治療學會第 39 次學術研討會壁報第一作者：《以實證醫學探討斷指再植術後手功能之預後》</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>最後更新：2026 年 12 月</footer>
+</body>
+</html>
