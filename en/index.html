@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yu-Chih Chang | Medical Device Application Engineer</title>
+<meta name="description" content="Occupational therapist with 8+ years of clinical experience who builds clinical software and assistive devices; 2026 ICARE Bronze Award.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1d2a2e;
+    --muted: #5b6b70;
+    --line: #dfe7e8;
+    --accent: #0f6b6e;
+    --accent-soft: #e6f2f2;
+    --warm: #c46a2b;
+    --paper: #ffffff;
+    --bg: #f3f6f6;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Inter", "Noto Sans TC", "PingFang TC", "Heiti TC", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(15,107,110,.35); }
+  a:hover { border-bottom-color: var(--accent); }
+
+  .toolbar {
+    max-width: 920px; margin: 24px auto 0; padding: 0 24px;
+    display: flex; justify-content: flex-end; gap: 10px;
+  }
+  .toolbar a {
+    border: 1px solid var(--accent); border-radius: 999px; padding: 6px 16px;
+    font-size: 14px; font-weight: 500; background: var(--paper);
+  }
+  .toolbar a.primary { background: var(--accent); color: #fff; }
+
+  .page {
+    max-width: 920px; margin: 16px auto 48px; background: var(--paper);
+    border-radius: 14px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 8px 28px rgba(16,48,52,.08);
+    overflow: hidden;
+  }
+
+  /* Header */
+  header.hero {
+    padding: 44px 56px 34px;
+    background: linear-gradient(135deg, #0f6b6e 0%, #134e5e 100%);
+    color: #fff; position: relative;
+  }
+  header.hero::after {
+    content: ""; position: absolute; right: -60px; top: -60px; width: 240px; height: 240px;
+    border-radius: 50%; border: 36px solid rgba(255,255,255,.06);
+  }
+  .name { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  .name h1 {
+    margin: 0; font-family: "Noto Serif TC", serif; font-weight: 900;
+    font-size: 40px; letter-spacing: .08em; line-height: 1.2;
+  }
+  .name .en { font-size: 17px; letter-spacing: .06em; opacity: .85; }
+  .role { margin: 8px 0 18px; font-size: 18px; font-weight: 500; letter-spacing: .04em; }
+  .role span { display: inline-block; background: rgba(255,255,255,.14); border-radius: 6px; padding: 2px 10px; }
+  .contact { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 14px; }
+  .contact a, .contact span { color: #fff; border-bottom: none; opacity: .95; }
+  .contact a:hover { text-decoration: underline; }
+  .contact b { font-weight: 500; opacity: .7; margin-right: 6px; }
+
+  /* Highlights */
+  .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border-bottom: 1px solid var(--line);
+  }
+  .stat { padding: 18px 20px 16px; text-align: center; border-right: 1px solid var(--line); }
+  .stat:last-child { border-right: none; }
+  .stat strong { display: block; font-size: 26px; font-weight: 900; color: var(--accent); line-height: 1.2; }
+  .stat small { font-size: 13px; color: var(--muted); }
+
+  main { padding: 10px 56px 40px; }
+  section { display: grid; grid-template-columns: 132px 1fr; gap: 0 28px; padding: 26px 0 8px; border-bottom: 1px solid var(--line); }
+  section:last-child { border-bottom: none; }
+  section > h2 {
+    margin: 2px 0 0; font-size: 16px; font-weight: 700; color: var(--accent);
+    letter-spacing: .1em; position: relative; padding-top: 10px;
+  }
+  section > h2::before { content: ""; position: absolute; top: 0; left: 0; width: 28px; height: 3px; background: var(--warm); border-radius: 2px; }
+  .body > p { margin: 0 0 12px; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; margin-bottom: 14px; }
+  .skill h3 { margin: 0 0 4px; font-size: 14px; font-weight: 700; }
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tags span { background: var(--accent-soft); color: #134e50; border-radius: 4px; padding: 1px 8px; font-size: 13px; }
+
+  /* Jobs */
+  .job { margin-bottom: 16px; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .job-head h3 { margin: 0; font-size: 16px; font-weight: 700; }
+  .job-head h3 em { font-style: normal; font-weight: 500; color: var(--muted); }
+  .job-head time { font-size: 13px; color: var(--muted); white-space: nowrap; }
+  ul { margin: 4px 0 0; padding-left: 1.15em; }
+  li { margin: 2px 0; }
+  li::marker { color: var(--accent); }
+
+  /* Projects */
+  .group { margin: 0 0 8px; font-size: 13px; font-weight: 700; color: var(--warm); letter-spacing: .12em; }
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
+  .card { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px 12px; break-inside: avoid; }
+  .card.wide { grid-column: 1 / -1; }
+  .card h3 { margin: 0; font-size: 15px; font-weight: 700; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .card h3 a { border-bottom: none; }
+  .card h3 a::after { content: "↗"; font-size: 12px; margin-left: 3px; }
+  .card .kind { font-size: 12.5px; font-weight: 500; color: var(--muted); }
+  .card p { margin: 4px 0 0; font-size: 14px; line-height: 1.65; }
+  .card .badge {
+    display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 500; color: #8a4512;
+    background: #fbeee3; border-radius: 4px; padding: 0 7px;
+  }
+
+  /* Education & certs */
+  .edu { font-weight: 700; margin: 0 0 8px; }
+  .certs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; margin: 0 0 14px; padding: 0; list-style: none; }
+  .certs li { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px dotted var(--line); padding-bottom: 4px; }
+  .certs li span:last-child { color: var(--muted); font-size: 13.5px; text-align: right; }
+
+  footer { text-align: center; color: var(--muted); font-size: 12px; padding: 0 0 32px; }
+
+  @media (max-width: 720px) {
+    body { font-size: 14.5px; }
+    header.hero { padding: 32px 22px 26px; }
+    .name h1 { font-size: 32px; }
+    main { padding: 4px 22px 28px; }
+    section { grid-template-columns: 1fr; padding-top: 22px; }
+    section > h2 { margin-bottom: 12px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .stat:nth-child(2) { border-right: none; }
+    .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    .skills, .projects, .certs { grid-template-columns: 1fr; }
+    .toolbar { padding: 0 16px; }
+    .page { border-radius: 0; margin-top: 12px; }
+  }
+
+  @page { size: A4; margin: 11mm 0 10mm; }
+  @page :first { margin: 0 0 10mm; }
+  @media print {
+    body { background: #fff; font-size: 10.2pt; line-height: 1.6; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .toolbar, footer { display: none; }
+    .page { max-width: none; margin: 0; border-radius: 0; box-shadow: none; overflow: visible; }
+    header.hero { padding: 11mm 15mm 7mm; }
+    header.hero::after { width: 170px; height: 170px; border-width: 26px; }
+    .name h1 { font-size: 27pt; }
+    .name .en { font-size: 11pt; }
+    .role { font-size: 12pt; margin: 4px 0 10px; }
+    .contact { font-size: 9.4pt; }
+    .stat { padding: 8px 8px 7px; }
+    .stat strong { font-size: 16pt; }
+    .stat small { font-size: 8.4pt; }
+    main { padding: 0 15mm; }
+    section { grid-template-columns: 30mm 1fr; gap: 0 5mm; padding: 12px 0 4px; }
+    section > h2 { font-size: 10.8pt; padding-top: 7px; letter-spacing: .06em; }
+    section > h2::before { width: 22px; height: 2.5px; }
+    .body > p { margin-bottom: 7px; }
+    .skills { gap: 5px 16px; margin-bottom: 7px; }
+    .skill h3 { font-size: 9.8pt; margin-bottom: 2px; }
+    .tags { gap: 3px; }
+    .tags span { font-size: 8.8pt; padding: 0 6px; }
+    .job { margin-bottom: 9px; break-inside: avoid; }
+    .job-head h3 { font-size: 10.8pt; }
+    .job-head time { font-size: 8.6pt; }
+    ul { margin-top: 2px; }
+    li { margin: 1px 0; }
+    .group { font-size: 9.2pt; margin-bottom: 6px; }
+    .projects { gap: 8px; margin-bottom: 11px; }
+    .card { padding: 8px 10px; border-radius: 6px; }
+    .card h3 { font-size: 10.5pt; }
+    .card .kind { font-size: 8.8pt; }
+    .card p { font-size: 9.4pt; line-height: 1.55; margin-top: 2px; }
+    .card .badge { font-size: 8.6pt; margin-top: 4px; }
+    .card h3 a::after { content: ""; }
+    .edu { margin-bottom: 4px; }
+    .certs { gap: 3px 18px; margin-bottom: 8px; }
+    .certs li { padding-bottom: 2px; }
+    .certs li span:last-child { font-size: 9.2pt; }
+    section.break-before { break-before: page; padding-top: 0; }
+    section:last-child { border-bottom: none; }
+    a { border-bottom: none; }
+  }
+  .name h1 { font-family: "Inter", sans-serif; font-weight: 800; letter-spacing: .01em; }
+  section > h2 { letter-spacing: .02em; }
+  .stat small { line-height: 1.35; display: block; }
+  @media print {
+    body { font-size: 9.1pt; line-height: 1.45; }
+    .body > p { margin-bottom: 5px; }
+    .tags span { font-size: 8pt; }
+    .skills { gap: 4px 14px; }
+    .skill h3 { font-size: 9pt; }
+    .job-head h3 { font-size: 9.6pt; }
+    .job { margin-bottom: 6px; }
+    .card { padding: 6px 9px; }
+    .card h3 { font-size: 9.6pt; }
+    .card .kind { font-size: 8pt; }
+    .card p { font-size: 8.5pt; line-height: 1.45; }
+    .card .badge { font-size: 7.9pt; }
+    .projects { gap: 6px; margin-bottom: 8px; }
+    .group { font-size: 8.2pt; }
+    .certs { grid-template-columns: 1fr; gap: 2px; }
+    .certs li span:last-child { font-size: 8.4pt; }
+    section { padding: 9px 0 3px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="toolbar">
+  <a href="../" class="lang">中文</a>
+  <a href="Yu-Chih_Chang_Resume_EN.pdf" class="primary" download>Download PDF</a>
+  <a href="mailto:thenaiver@gmail.com">Email me</a>
+</nav>
+
+<div class="page">
+  <header class="hero">
+    <div class="name">
+      <h1>Yu-Chih Chang</h1>
+      <span class="en">張育誌</span>
+    </div>
+    <p class="role"><span>Medical Device Application Engineer</span></p>
+    <div class="contact">
+      <span><b>Phone</b>+886 975 052 582</span>
+      <a href="mailto:thenaiver@gmail.com"><b>Email</b>thenaiver@gmail.com</a>
+      <span><b>Location</b>Taichung, Taiwan</span>
+      <a href="https://apps.apple.com/tw/developer/yu-chih-chang/id1873729543"><b>App Store</b>Developer page</a>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><strong>8+ yrs</strong><small>Clinical occupational therapy</small></div>
+    <div class="stat"><strong>20+</strong><small>OT interns supervised</small></div>
+    <div class="stat"><strong>4</strong><small>Healthcare iOS apps published</small></div>
+    <div class="stat"><strong>Bronze</strong><small>2026 ICARE Universal Design</small></div>
+  </div>
+
+  <main>
+    <section>
+      <h2>Summary</h2>
+      <div class="body">
+        <p>Occupational therapist with 8+ years of clinical experience in adult brain injury, hand trauma, pediatric early intervention and assistive device assessment. I know how therapists and caregivers actually use equipment, and I have sold assistive devices, run department procurement and trained 20+ OT interns: a fit for product demos, user training and clinical support.</p>
+        <p>I also build clinical tools, from AI report writing to multilingual care communication, with four healthcare iOS apps on the App Store. My wheelchair repositioning aid won a 2026 ICARE Bronze Award (patent pending). I translate clinical feedback into requirements engineers can build on.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="body">
+        <div class="skills">
+          <div class="skill"><h3>Clinical &amp; user needs</h3><div class="tags"><span>Adult brain injury</span><span>Hand trauma</span><span>Pediatric early intervention</span><span>Class A assistive device assessment</span><span>Home environment assessment</span><span>Long-term care &amp; reablement</span><span>Exercise therapy &amp; movement analysis</span></div></div>
+          <div class="skill"><h3>Medical devices &amp; assistive tech</h3><div class="tags"><span>Device fitting &amp; sales</span><span>Consumables procurement &amp; tracking</span><span>Prototype validation planning</span><span>Patent disclosure</span></div></div>
+          <div class="skill"><h3>Quality &amp; evidence</h3><div class="tags"><span>Quality control circles (QCC)</span><span>Evidence-based appraisal</span><span>mini-CEX assessment</span><span>Outcome metric design</span></div></div>
+          <div class="skill"><h3>Embedded &amp; hardware</h3><div class="tags"><span>ESP32-S3</span><span>Arduino</span><span>I2C sensors / IMU</span><span>C++</span><span>3D printing</span></div></div>
+          <div class="skill"><h3>Software &amp; data</h3><div class="tags"><span>iOS / iPadOS publishing</span><span>Web front end</span><span>Python FastAPI</span><span>Docker</span><span>Qdrant vector search</span><span>Local LLMs (Ollama)</span></div></div>
+          <div class="skill"><h3>Workflow</h3><div class="tags"><span>Automated testing</span><span>AI-assisted development</span><span>App Store review</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="body">
+        <div class="job">
+          <div class="job-head"><h3>Fengyuan Hospital, Ministry of Health and Welfare <em>| Occupational Therapist &amp; Clinical Instructor, Rehabilitation</em></h3><time>Jun 2018 – Present</time></div>
+          <ul>
+            <li>Assess and treat adults with brain injury or hand trauma and children in early intervention.</li>
+            <li>Run department procurement; moved paper consumables tracking into an Access database so tracking and purchasing could be searched.</li>
+            <li>In a quality circle on falls among stroke patients, condensed family education into a one-page handout with a QR code families can revisit anytime.</li>
+            <li>Clinical instructor for more than 20 occupational therapy interns.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><h3>Central Taiwan University of Science and Technology <em>| Visiting Lecturer, Department of Nursing</em></h3><time>2019 – Present</time></div>
+          <ul><li>Teach long-term care courses; wrote the 2026 course materials “Home Reablement” and “Assistive Devices and Home Environment Assessment.”</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><h3>Gude Medical Supplies (顧德醫療器材行) <em>| Consultant &amp; Sales</em></h3></div>
+          <ul><li>Assistive device sales, product concepts and competition proposals; represented the team at the 2026 ICARE finals.</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><h3>治療師營業中 (Therapist Studio) <em>| Founder &amp; Product Developer</em></h3></div>
+          <ul><li>Built the PlayLens product line for pediatric therapy records and wrote its B2B subscription business plan.</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><h3>Landseed International Hospital <em>| Occupational Therapist</em></h3></div>
+          <ul><li>Occupational therapy for neurological rehabilitation and hand injury patients.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="break-before">
+      <h2>Projects</h2>
+      <div class="body">
+        <p class="group">ASSISTIVE &amp; MEDICAL DEVICES</p>
+        <div class="projects">
+          <div class="card">
+            <h3>Yi Ban Zheng Jing 一扳正經 <span class="kind">Wheelchair repositioning aid</span></h3>
+            <p>An assistive device concept for wheelchair users who slide forward in the seat and the caregivers who reposition them. Wrote the prototype validation plan and the test package for discussions with a machine shop.</p>
+            <span class="badge"><a href="https://www.bsmi.gov.tw/wSite/fp?ctNode=8157&amp;mp=3&amp;xItem=130558">2026 ICARE Bronze Award</a> · finals presenter · invention patent pending</span>
+          </div>
+          <div class="card">
+            <h3>ESP32-S3 6-axis motion sensor <span class="kind">Embedded prototype</span></h3>
+            <p>Wrote firmware with Arduino CLI to read a QMI8658 IMU over I2C; a test run logged 1,751 samples at a steady 50 Hz with no transfer errors. Also self-taught 3D printing and C++ to build motion sensor prototypes trialed in clinic.</p>
+          </div>
+        </div>
+
+        <p class="group">CLINICAL REPORTING &amp; ASSESSMENT</p>
+        <div class="projects">
+          <div class="card">
+            <h3><a href="https://apps.apple.com/tw/app/%E6%87%B6%E7%9A%84%E5%AF%AB/id6761502859">懶的寫</a> <span class="kind">AI auto-fill for assistive device assessments</span></h3>
+            <p>Therapists dictate, record on Apple Watch or photograph paper forms; AI fills in government walking-aid and wheelchair assessment reports plus MMSE and IADL forms. Fields not mentioned stay blank, and the therapist checks every item before export.</p>
+            <span class="badge">Cuts report writing time by at least half</span>
+          </div>
+          <div class="card">
+            <h3><a href="https://webapp-phi-pink.vercel.app">PlayLens Joint Assessment</a> <span class="kind">Report writing system</span></h3>
+            <p>Helps OT, PT and ST write joint developmental assessment reports for children. Parsed 666 past reports into 8,548 deduplicated reference passages; AI drafts from passages matched by discipline, domain and age, severity ratings stay with the therapist, and final reports export to Word or PDF.</p>
+            <span class="badge">Cuts report writing time by at least half</span>
+          </div>
+        </div>
+
+        <p class="group">REHABILITATION, COMMUNICATION &amp; EDUCATION</p>
+        <div class="projects">
+          <div class="card">
+            <h3><a href="https://claude.ai/artifact/YDAYLSGptYFa6p3uniFj1z">動作解剖 Motion Anatomy</a> <span class="kind">Exercise therapy web &amp; iPad app</span></h3>
+            <p>3D skeletal animations explain 19 movements, including knee valgus in squats, badminton and pickleball technique, and 6 corrective exercises. Colors show which muscles contract or lengthen, correct and faulty forms are compared, and 29 studies are cited.</p>
+          </div>
+          <div class="card">
+            <h3><a href="https://apps.apple.com/tw/app/%E7%84%A1%E6%87%BC%E9%9B%A2/id6838846108">無懼離</a> <span class="kind">Multilingual care communication app</span></h3>
+            <p>Helps Taiwanese families, clinicians and migrant caregivers talk to each other with picture, text and audio cards in Indonesian, Vietnamese and Filipino. Built-in cards work offline; users can add their own cards and recordings.</p>
+          </div>
+          <div class="card">
+            <h3><a href="https://apps.apple.com/tw/app/talkfree-%E6%BA%9D%E9%80%9A%E6%9D%BF/id6835513326">talkfree</a> <span class="kind">AAC communication app</span></h3>
+            <p>A picture-card AAC app for children with aphasia or autism. Local-first: no client data is sent to outside services.</p>
+            <span class="badge">Peaked at #75 on the App Store daily chart</span>
+          </div>
+          <div class="card">
+            <h3><a href="https://roychangmacminimac-mini.taile09ce9.ts.net:10000/3goodai-2026-wait-your-turn/">語你同行</a> <span class="kind">AI conversation practice</span></h3>
+            <p>Runs on-device: Qwen3-ASR transcribes speech, a Qwen chat model writes the reply and Qwen3-TTS voices the character. Therapists tune question type, sentence length, follow-ups and speech rate; the review page shows per-turn transcripts, intelligibility and possible stuttering markers.</p>
+          </div>
+          <div class="card wide">
+            <h3><a href="https://apps.apple.com/tw/app/playlens-%E6%88%90%E9%95%B7%E7%B4%80%E9%8C%84/id6787559821">PlayLens 成長紀錄</a> <span class="kind">Pediatric therapy records app</span></h3>
+            <p>Connects therapy records, therapist review and home activity tracking.</p>
+            <span class="badge">1st on the waitlist, Hsinchu Smart Sandbox program</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education &amp; Licenses</h2>
+      <div class="body">
+        <p class="edu">B.S. in Occupational Therapy, Kaohsiung Medical University</p>
+        <ul class="certs">
+          <li><span>Occupational Therapist License</span><span>Ministry of Health and Welfare</span></li>
+          <li><span>Class A Assistive Device Assessor Training</span><span></span></li>
+          <li><span>Long-Term Care Service Personnel Certificate</span><span>Taichung City Government</span></li>
+          <li><span>Long-Term Care Professional Training</span><span>Taichung City Health Bureau</span></li>
+          <li><span>mini-CEX Clinical Teacher Training</span><span>China Medical University</span></li>
+          <li><span>Redcord Rehabilitation Course</span><span>Redcord</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Awards &amp; Publications</h2>
+      <div class="body">
+        <ul>
+          <li>Bronze Award, 2026 ICARE Universal Design Competition for Assistive Products: Yi Ban Zheng Jing, finals presenter</li>
+          <li>1st on the waitlist, Hsinchu Smart Sandbox program: PlayLens</li>
+          <li>First author, poster at the 39th Annual Conference of the Taiwan Occupational Therapy Association (2020): “Prognosis of Hand Function after Digit Replantation: An Evidence-Based Review”</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>Last updated: December 2026</footer>
+</body>
+</html>
